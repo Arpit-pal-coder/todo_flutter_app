@@ -1,0 +1,37 @@
+name: todo_app
+description: A complete todo app with due dates, categories, filtering, and graphical representations.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management solution
+  provider: ^6.0.5
+
+  # For date formatting and localization
+  intl: 0.20.2
+
+  # For creating the charts and graphs on the stats screen
+  fl_chart: ^0.65.0
+
+  # For generating unique IDs for each todo item
+  uuid: ^4.2.1
+
+  # Needed for flutter_localizations for date pickers
+  flutter_localizations:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+  generate: true
