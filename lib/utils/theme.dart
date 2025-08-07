@@ -12,7 +12,8 @@ final lightTheme = ThemeData(
     foregroundColor: Colors.black,
     elevation: 0,
   ),
-  cardTheme: CardTheme(
+  // The fix is here: using CardThemeData instead of CardTheme
+  cardTheme: CardThemeData(
     color: Colors.white,
     shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
     elevation: 2,
@@ -45,7 +46,8 @@ final darkTheme = ThemeData(
     foregroundColor: Colors.white,
     elevation: 0,
   ),
-  cardTheme: CardTheme(
+  // The fix is here: using CardThemeData instead of CardTheme
+  cardTheme: CardThemeData(
     color: Colors.grey[850],
     shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
     elevation: 4,
